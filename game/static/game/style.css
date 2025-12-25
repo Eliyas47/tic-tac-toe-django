@@ -1,0 +1,115 @@
+body {
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: white;
+    margin: 0;
+}
+
+.game-container {
+    background: #111;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    text-align: center;
+    width: 350px;
+    max-width: 95%;
+}
+
+h1 {
+    margin-bottom: 15px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.cell {
+    width: 100%;
+    aspect-ratio: 1;
+    background: #222;
+    border: none;
+    border-radius: 12px;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.cell:hover {
+    background: #333;
+}
+
+.cell.X {
+    color: #00e5ff;
+}
+
+.cell.O {
+    color: #ff4081;
+}
+
+#status {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+button.reset {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #ff4081;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button.reset:hover {
+    background: #ff1c6d;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+/* MODE SELECT */
+.mode-select {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.mode-select button {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.mode-select button:first-child {
+    background: #00e5ff;
+    color: #000;
+}
+
+.mode-select button:last-child {
+    background: #ff4081;
+    color: #fff;
+}

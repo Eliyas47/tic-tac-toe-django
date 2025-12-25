@@ -1,0 +1,50 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tic Tac Toe Pro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'game/style.css' %}">
+</head>
+<body>
+
+<div class="game-container">
+
+    <h1>🎮 Tic Tac Toe Pro</h1>
+
+    <!-- GAME MODE SELECTION -->
+    <div class="mode-select">
+        <button onclick="setMode('ai')">🤖 Play with Machine</button>
+        <button onclick="setMode('friend')">👥 Play with Friend</button>
+    </div>
+
+    <!-- SCOREBOARD -->
+    <div class="scoreboard">
+        <span>X: {{ score.x }}</span>
+        <span>O: {{ score.o }}</span>
+        <span>Draw: {{ score.draw }}</span>
+    </div>
+
+    <!-- GAME STATUS -->
+    <p id="status">Choose a game mode</p>
+
+    <!-- GAME BOARD -->
+    <div class="board" id="board"></div>
+
+    <button class="reset" onclick="resetGame()">Restart Game</button>
+
+    <footer>
+        Developed by <strong>Eliyas Siyoum</strong><br>
+        GitHub: <a href="https://github.com/Eliyas47" target="_blank">Eliyas47</a>
+    </footer>
+
+</div>
+
+<!-- SOUND EFFECTS -->
+<audio id="clickSound" src="{% static 'game/click.mp3' %}"></audio>
+<audio id="winSound" src="{% static 'game/win.mp3' %}"></audio>
+
+<script src="{% static 'game/game.js' %}"></script>
+</body>
+</html>
